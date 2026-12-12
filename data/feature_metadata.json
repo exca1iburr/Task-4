@@ -1,0 +1,133 @@
+{
+  "dataset_name": "maharshipandya/spotify-tracks-dataset (cleaned TuneMatch subset)",
+  "license": "ODbL (Open Database License); Spotify-derived audio descriptors",
+  "catalogue_tracks": 80834,
+  "numerical_features": {
+    "tempo": {
+      "label": "Tempo",
+      "unit": "BPM",
+      "description": "Estimated overall tempo of the track in beats per minute.",
+      "min_bound": 0.0,
+      "max_bound": 250.0,
+      "step": 1.0,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 30.2,
+      "observed_max": 243.372,
+      "observed_mean": 122.3486,
+      "observed_std": 29.7012
+    },
+    "energy": {
+      "label": "Energy",
+      "unit": "0-1 scale",
+      "description": "Perceptual measure of intensity and activity (0.0 to 1.0).",
+      "min_bound": 0.0,
+      "max_bound": 1.0,
+      "step": 0.01,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "observed_mean": 0.6362,
+      "observed_std": 0.2577
+    },
+    "danceability": {
+      "label": "Danceability",
+      "unit": "0-1 scale",
+      "description": "Suitability for dancing based on tempo, rhythm stability, and beat strength (0.0 to 1.0).",
+      "min_bound": 0.0,
+      "max_bound": 1.0,
+      "step": 0.01,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 0.0513,
+      "observed_max": 0.985,
+      "observed_mean": 0.5604,
+      "observed_std": 0.1763
+    },
+    "acousticness": {
+      "label": "Acousticness",
+      "unit": "0-1 scale",
+      "description": "Confidence measure from 0.0 to 1.0 of whether the track is acoustic.",
+      "min_bound": 0.0,
+      "max_bound": 1.0,
+      "step": 0.01,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 0.0,
+      "observed_max": 0.996,
+      "observed_mean": 0.3289,
+      "observed_std": 0.3395
+    },
+    "instrumentalness": {
+      "label": "Instrumentalness",
+      "unit": "0-1 scale",
+      "description": "Likelihood that a track contains no vocals (0.0 to 1.0).",
+      "min_bound": 0.0,
+      "max_bound": 1.0,
+      "step": 0.01,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 0.0,
+      "observed_max": 1.0,
+      "observed_mean": 0.1841,
+      "observed_std": 0.331
+    },
+    "valence": {
+      "label": "Valence",
+      "unit": "0-1 scale",
+      "description": "Musical positiveness conveyed by a track (0.0 low/somber to 1.0 cheerful).",
+      "min_bound": 0.0,
+      "max_bound": 1.0,
+      "step": 0.01,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 0.0,
+      "observed_max": 0.995,
+      "observed_mean": 0.4641,
+      "observed_std": 0.263
+    },
+    "loudness": {
+      "label": "Loudness",
+      "unit": "dB",
+      "description": "Overall average loudness in decibels (typically -60 to 0 dB).",
+      "min_bound": -60.0,
+      "max_bound": 5.0,
+      "step": 0.5,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": -46.591,
+      "observed_max": 4.532,
+      "observed_mean": -8.5696,
+      "observed_std": 5.2592
+    },
+    "speechiness": {
+      "label": "Speechiness",
+      "unit": "0-1 scale",
+      "description": "Presence of spoken words in a track (0.0 to 1.0).",
+      "min_bound": 0.0,
+      "max_bound": 1.0,
+      "step": 0.01,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 0.0221,
+      "observed_max": 0.965,
+      "observed_mean": 0.0892,
+      "observed_std": 0.1168
+    },
+    "liveness": {
+      "label": "Liveness",
+      "unit": "0-1 scale",
+      "description": "Detects audience presence in the recording (0.0 to 1.0).",
+      "min_bound": 0.0,
+      "max_bound": 1.0,
+      "step": 0.01,
+      "source": "maharshipandya/spotify-tracks-dataset (Spotify audio descriptors)",
+      "observed_min": 0.0092,
+      "observed_max": 1.0,
+      "observed_mean": 0.2194,
+      "observed_std": 0.1978
+    }
+  },
+  "discrete_musical_metadata": [
+    "key",
+    "mode",
+    "time_signature"
+  ],
+  "missing_from_dataset": [
+    "mood_tags",
+    "album_artwork_url"
+  ]
+}
